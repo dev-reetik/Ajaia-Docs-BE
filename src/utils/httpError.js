@@ -1,0 +1,6 @@
+// error with an http status
+export function httpError(status, message) {
+  const err = new Error(message);
+  err.status = status;
+  return err;
+}
